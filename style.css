@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #ff67d4, #6b66ff, #4df1ff);
+    background-size: 300% 300%;
+    animation: gradientMove 6s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255,255,255,0.5);
+    animation: fadeIn 1.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.85); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.title { font-size: 2rem; color: white; }
+.name { color: #ffd700; font-weight: 800; }
+
+#typewriter { font-size: 18px; color: white; margin-top: 10px; }
+
+button {
+    background: #ff22aa;
+    border: none;
+    padding: 13px 30px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+button:hover { transform: scale(1.08); }
+
+.slideshow img {
+    width: 260px;
+    height: 260px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-top: 14px;
+    box-shadow: 0 0 12px rgba(255,255,255,0.4);
+}
+
+/* popup */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* confetti */
+.confetti {
+    position: fixed;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    animation: fall 3s linear;
+}
+
+@keyframes fall {
+    to { transform: translateY(100vh) rotate(360deg); }
+}
+
+footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
